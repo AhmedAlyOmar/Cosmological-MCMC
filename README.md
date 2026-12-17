@@ -10,7 +10,7 @@ Under the supervision of **Dr. Mahmoud Hashim** and **Dr. Amr El-Zant**, I first
 
 After gaining HPC access, I reorganized the Colab code into proper Python modules (what you see here), with the physics remaining (mostly) unchanged for cleaner structure and more robust runs that use HPC resources. Later, I transitioned the workflow to the **MontePython** ecosystem (which already provides standard likelihoods and data interfaces). Thus, this repo preserves my **standalone** implementation.
 
-**Main science target:** set up and explore cosmological parameter inference with **Type Ia Supernovae (Pantheon+SH0ES dataset)** and **BAO (DESI 2025 data release)**, optionally with an **$H_0$ prior**.
+**Main science target:** set up and explore cosmological parameter inference with **Type Ia Supernovae (Pantheon+SH0ES dataset)** and **BAO (DESI 2025 data release)**, optionally with an **$H_0$ prior**. The joint runs are exploratory and not fully converged
 
 ---
 
